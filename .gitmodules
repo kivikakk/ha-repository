@@ -1,0 +1,3 @@
+[submodule "ha-kiwix"]
+	path = ha-kiwix
+	url = https://github.com/kivikakk/ha-kiwix
